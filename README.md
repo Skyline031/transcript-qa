@@ -4,7 +4,7 @@ A command-line quality check for a finished transcript, built around the things 
 
 Transcription work is judged on details: a stray `[inaudible]`, a speaker label that changes halfway through, a double space, a repeated word, an unclosed bracket, or a word count that does not match the audio length. This tool reads the transcript, checks those things, and writes a report with the exact line numbers and a readiness score.
 
-Open `reports/sample_report.html` in a browser to see the report, or read `reports/sample_report.md` here on GitHub.
+The generated report for the sample is in `reports/sample_report.md`.
 
 ## What it checks
 
