@@ -1,0 +1,1 @@
+# transcript-qa has no third-party dependencies; Python 3.10+
